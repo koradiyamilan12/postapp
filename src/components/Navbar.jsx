@@ -2,7 +2,6 @@ import "./Navbar.css";
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import Logout from "./Logout";
-import logo from "../assets/logo.png";
 import { FiSun, FiMoon } from "react-icons/fi";
 import { useDispatch, useSelector } from "react-redux";
 import { toggleTheme } from "../app/theme/themeSlice";
@@ -18,7 +17,6 @@ const Navbar = () => {
     <header>
       <nav className="navbar">
         <Link to={"/"} className="logo-wrapper">
-          <img src={logo} alt="Logo" className="logo" />
           <h2 className="nav-item">Final Project</h2>
         </Link>
         <div>
