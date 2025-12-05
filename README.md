@@ -1,4 +1,4 @@
-# 🧠 Final Project - Role-Based Post Management Web App 🚀
+# 🧠 Role-Based Post Management Web App 🚀
 
 Welcome to the **React Role-Based Post Management System**! This is a modern, responsive, and interactive front-end project built using **React JS** and **CSS**. The application allows users to explore posts and admins to create and manage their own posts using localStorage, with authentication and role-based access built in. 🎯
 
@@ -6,7 +6,7 @@ Welcome to the **React Role-Based Post Management System**! This is a modern, re
 
 ## 🌐 Live Demo
 
-🔗 Link to Live Demo: (coming soon)
+🔗 Link to Live Demo: [Live Demo](https://postapp-tau.vercel.app)
 
 ---
 
